@@ -11,7 +11,7 @@ Rendre le fichier exploitable pour l'analyse, sans modifier le fichier d'origine
 ## Données
 
 - Fichier : `comptes-campagne-legislatives-2022.csv`
-- Source : [à compléter : organisme et lien de téléchargement]
+- Source : https://www.data.gouv.fr/datasets/comptes-de-campagne-elections-legislatives-generales-des-12-et-19-juin-2022?resource_id=5fa22e75-3a77-4bdc-a6e4-83e3b87b9c35
 - Contenu : 6 292 lignes (une par candidat) et 81 colonnes : dépenses et recettes déclarées, dépenses et recettes retenues, emprunts, décision de la commission.
 - Format : CSV, séparateur `;`, encodage `cp1252`.
 
@@ -54,4 +54,3 @@ Le fichier de données n'est pas inclus dans ce dépôt : [à compléter : tél�
 - Le nom du candidat n'est pas encore découpé en sexe, nom et prénom.
 - La colonne `circonscription_lbl` n'est pas encore séparée en code et libellé.
 - À vérifier : que `departement_lbl` et `departement_code` ne sont pas inversés.
-- Les mêmes traitements restent à appliquer aux autres années (2012...), de manière homogène, une fois les arbitrages définis.
